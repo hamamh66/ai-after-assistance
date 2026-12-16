@@ -1,5 +1,7 @@
 # What remains after AI assistance?
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25305787.svg)](https://doi.org/10.5281/zenodo.25305787)
+
 Reproducible analysis for the article *What remains after AI assistance? Sharp bounds on uncertainty in tutor and advice comparisons* (H. Hamam).
 
 The code regenerates every figure, table and number of the article from aggregate estimates transcribed from published studies. It answers two questions that arise when only summary statistics are available:
@@ -56,7 +58,9 @@ Intervals use normal approximations conditional on the items. Constructed respon
 
 ## Citation
 
-See `CITATION.cff`. Please also cite the original empirical studies above.
+Hamam, H. (2026). *What remains after AI assistance? Reproducible analysis of weighted tutor comparisons and sharp participant-allocation bounds* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25305787
+
+See also `CITATION.cff`. Please also cite the original empirical studies above.
 
 ## Licence
 
