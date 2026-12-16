@@ -391,6 +391,110 @@
     {
       "check": "Warning is dominated by Both on both conditional rates",
       "passed": true
+    },
+    {
+      "check": "Simultaneous threshold on practice weight, printed inputs (0.156133): reproduced 0.156133",
+      "passed": true
+    },
+    {
+      "check": "Threshold after allowing for rounding (0.180982): reproduced 0.180982",
+      "passed": true
+    },
+    {
+      "check": "Pointwise crossing under independence (0.000378): reproduced 0.000378",
+      "passed": true
+    },
+    {
+      "check": "Practice difference H_a (22.4): reproduced 22.4",
+      "passed": true
+    },
+    {
+      "check": "Exam difference H_u (5.0): reproduced 5.0",
+      "passed": true
+    },
+    {
+      "check": "Correlation threshold r* (0.004): reproduced 0.003856",
+      "passed": true
+    },
+    {
+      "check": "Table 4 Source: difference 4.0: reproduced 4.0",
+      "passed": true
+    },
+    {
+      "check": "Table 4 Source: minimum SE 0.206: reproduced 0.205996",
+      "passed": true
+    },
+    {
+      "check": "Table 4 Source: maximum SE 3.916: reproduced 3.915887",
+      "passed": true
+    },
+    {
+      "check": "Table 4 Source: lower limit at minimum 3.596: reproduced 3.596255",
+      "passed": true
+    },
+    {
+      "check": "Table 4 Source: lower limit at maximum -3.675: reproduced -3.674998",
+      "passed": true
+    },
+    {
+      "check": "Table 4 Warning: difference 5.0: reproduced 5.0",
+      "passed": true
+    },
+    {
+      "check": "Table 4 Warning: minimum SE 0.204: reproduced 0.203953",
+      "passed": true
+    },
+    {
+      "check": "Table 4 Warning: maximum SE 4.106: reproduced 4.106313",
+      "passed": true
+    },
+    {
+      "check": "Table 4 Warning: lower limit at minimum 4.6: reproduced 4.600259",
+      "passed": true
+    },
+    {
+      "check": "Table 4 Warning: lower limit at maximum -3.048: reproduced -3.048226",
+      "passed": true
+    },
+    {
+      "check": "Table 4 Both: difference 10.0: reproduced 10.0",
+      "passed": true
+    },
+    {
+      "check": "Table 4 Both: minimum SE 0.182: reproduced 0.182268",
+      "passed": true
+    },
+    {
+      "check": "Table 4 Both: maximum SE 3.976: reproduced 3.975743",
+      "passed": true
+    },
+    {
+      "check": "Table 4 Both: lower limit at minimum 9.643: reproduced 9.642761",
+      "passed": true
+    },
+    {
+      "check": "Table 4 Both: lower limit at maximum 2.208: reproduced 2.207687",
+      "passed": true
+    },
+    {
+      "check": "Widest compatible interval for Both, lower end (2.21): reproduced 2.207687",
+      "passed": true
+    },
+    {
+      "check": "Widest compatible interval for Both, upper end (17.79): reproduced 17.792313",
+      "passed": true
+    },
+    {
+      "check": "Rounding-robust lower limit for Both exceeds 0.33: reproduced True",
+      "passed": true
+    },
+    {
+      "check": "Exhaustive enumeration: 2,629 comparisons over 11,402 allocations: reproduced (2629, 11402)",
+      "passed": true
+    },
+    {
+      "check": "Audit counts (5, 1, 5, 0): reproduced [5, 1, 5, 0]",
+      "passed": true
     }
   ]
 }
