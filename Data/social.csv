@@ -1,0 +1,4 @@
+contrast,b,low95,high95
+Peer vs journal,-0.14,-0.24,-0.04
+Peer vs chatbot,-0.13,-0.23,-0.03
+Chatbot vs journal,-0.01,-0.13,0.10

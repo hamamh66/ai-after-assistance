@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, together with the original empirical studies listed in the README."
+title: "What remains after AI assistance? Reproducible analysis of weighted tutor comparisons and sharp participant-allocation bounds"
+type: software
+version: "1.0.0"
+date-released: "2026-12-16"
+license: MIT
+repository-code: "https://github.com/hamamh66/ai-after-assistance"
+authors:
+  - family-names: Hamam
+    given-names: Habib
+    orcid: "https://orcid.org/0000-0002-5320-1012"
+    affiliation: "Université de Moncton"
+keywords:
+  - generative AI
+  - unaided performance
+  - partial identification
+  - human-AI interaction
+  - reproducibility

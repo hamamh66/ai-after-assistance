@@ -1,0 +1,25 @@
+arm,multiplier,margin,low,high,state
+GPT Base,1.644854,1,-9.018679,-1.781321,deficit
+GPT Base,1.644854,2,-9.018679,-1.781321,uncertain
+GPT Base,1.644854,3,-9.018679,-1.781321,uncertain
+GPT Base,1.644854,5,-9.018679,-1.781321,uncertain
+GPT Base,1.959964,1,-9.711921,-1.088079,deficit
+GPT Base,1.959964,2,-9.711921,-1.088079,uncertain
+GPT Base,1.959964,3,-9.711921,-1.088079,uncertain
+GPT Base,1.959964,5,-9.711921,-1.088079,uncertain
+GPT Base,2.1,1,-10.02,-0.78,uncertain
+GPT Base,2.1,2,-10.02,-0.78,uncertain
+GPT Base,2.1,3,-10.02,-0.78,uncertain
+GPT Base,2.1,5,-10.02,-0.78,uncertain
+GPT Tutor,1.644854,1,-2.53831,1.73831,uncertain
+GPT Tutor,1.644854,2,-2.53831,1.73831,uncertain
+GPT Tutor,1.644854,3,-2.53831,1.73831,equivalent
+GPT Tutor,1.644854,5,-2.53831,1.73831,equivalent
+GPT Tutor,1.959964,1,-2.947953,2.147953,uncertain
+GPT Tutor,1.959964,2,-2.947953,2.147953,uncertain
+GPT Tutor,1.959964,3,-2.947953,2.147953,equivalent
+GPT Tutor,1.959964,5,-2.947953,2.147953,equivalent
+GPT Tutor,2.1,1,-3.13,2.33,uncertain
+GPT Tutor,2.1,2,-3.13,2.33,uncertain
+GPT Tutor,2.1,3,-3.13,2.33,uncertain
+GPT Tutor,2.1,5,-3.13,2.33,equivalent

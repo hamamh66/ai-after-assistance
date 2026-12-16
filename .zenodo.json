@@ -1,0 +1,21 @@
+{
+  "title": "What remains after AI assistance? Reproducible analysis of weighted tutor comparisons and sharp participant-allocation bounds",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Python notebook, scripts and transcribed aggregate data reproducing every figure, table and number of the article \"What remains after AI assistance? Sharp bounds on uncertainty in tutor and advice comparisons\". The code computes covariance-free weighted comparisons of tutoring interfaces from separately reported coefficients, exact minimum and maximum participant-based standard errors compatible with two aggregate response totals, and exhaustive enumeration checks. No participant-level data are included.",
+  "creators": [
+    {
+      "name": "Hamam, Habib",
+      "affiliation": "Université de Moncton",
+      "orcid": "0000-0002-5320-1012"
+    }
+  ],
+  "keywords": [
+    "generative AI",
+    "unaided performance",
+    "partial identification",
+    "human-AI interaction",
+    "reproducibility"
+  ]
+}

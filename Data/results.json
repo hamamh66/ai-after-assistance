@@ -1,0 +1,396 @@
+{
+  "audit": {
+    "n_reports": 9,
+    "counts": {
+      "during": 5,
+      "same_session_unaided": 1,
+      "delayed_outcome": 5,
+      "verified_interval": 0
+    },
+    "linked_and_multiday": 2,
+    "counts_without_judgement_example": {
+      "during": 4,
+      "same_session_unaided": 1,
+      "delayed_outcome": 5,
+      "verified_interval": 0
+    }
+  },
+  "tutor": {
+    "H_a": 22.400000000000002,
+    "H_u": 5.0,
+    "dG": -17.4,
+    "worst_case_95": {
+      "practice": [
+        10.0522268,
+        34.747773200000005
+      ],
+      "exam": [
+        -1.8598740000000005,
+        11.859874000000001
+      ],
+      "change": [
+        -36.6076472,
+        1.8076472000000017
+      ]
+    },
+    "r_star": 0.0038559111875044747,
+    "changes": [
+      {
+        "arm": "GPT Base",
+        "rho": -1,
+        "G": -19.1,
+        "SE": 5.300000000000001,
+        "low95": -29.4878092,
+        "high95": -8.7121908
+      },
+      {
+        "arm": "GPT Base",
+        "rho": 0,
+        "G": -19.1,
+        "SE": 3.801315561749643,
+        "low95": -26.55044165366908,
+        "high95": -11.649558346330924
+      },
+      {
+        "arm": "GPT Base",
+        "rho": 0.5,
+        "G": -19.1,
+        "SE": 2.762245463386627,
+        "low95": -24.513901667401107,
+        "high95": -13.686098332598895
+      },
+      {
+        "arm": "GPT Base",
+        "rho": 0.8,
+        "G": -19.1,
+        "SE": 1.880957203128237,
+        "low95": -22.786608403672034,
+        "high95": -15.413391596327969
+      },
+      {
+        "arm": "GPT Base",
+        "rho": 1,
+        "G": -19.1,
+        "SE": 0.9000000000000002,
+        "low95": -20.863967600000002,
+        "high95": -17.3360324
+      },
+      {
+        "arm": "GPT Tutor",
+        "rho": -1,
+        "G": -36.5,
+        "SE": 4.5,
+        "low95": -45.319838000000004,
+        "high95": -27.680162
+      },
+      {
+        "arm": "GPT Tutor",
+        "rho": 0,
+        "G": -36.5,
+        "SE": 3.453983207834109,
+        "low95": -43.26968274395937,
+        "high95": -29.730317256040628
+      },
+      {
+        "arm": "GPT Tutor",
+        "rho": 0.5,
+        "G": -36.5,
+        "SE": 2.787471972953271,
+        "low95": -41.96334471799739,
+        "high95": -31.036655282002616
+      },
+      {
+        "arm": "GPT Tutor",
+        "rho": 0.8,
+        "G": -36.5,
+        "SE": 2.2965191050805567,
+        "low95": -41.00109477127011,
+        "high95": -31.998905228729893
+      },
+      {
+        "arm": "GPT Tutor",
+        "rho": 1,
+        "G": -36.5,
+        "SE": 1.9000000000000004,
+        "low95": -40.2239316,
+        "high95": -32.7760684
+      }
+    ],
+    "decisions": [
+      {
+        "arm": "GPT Base",
+        "multiplier": 1.644854,
+        "margin": 1,
+        "low": -9.0186788,
+        "high": -1.7813211999999998,
+        "state": "deficit"
+      },
+      {
+        "arm": "GPT Base",
+        "multiplier": 1.644854,
+        "margin": 2,
+        "low": -9.0186788,
+        "high": -1.7813211999999998,
+        "state": "uncertain"
+      },
+      {
+        "arm": "GPT Base",
+        "multiplier": 1.644854,
+        "margin": 3,
+        "low": -9.0186788,
+        "high": -1.7813211999999998,
+        "state": "uncertain"
+      },
+      {
+        "arm": "GPT Base",
+        "multiplier": 1.644854,
+        "margin": 5,
+        "low": -9.0186788,
+        "high": -1.7813211999999998,
+        "state": "uncertain"
+      },
+      {
+        "arm": "GPT Base",
+        "multiplier": 1.959964,
+        "margin": 1,
+        "low": -9.711920800000001,
+        "high": -1.0880792000000001,
+        "state": "deficit"
+      },
+      {
+        "arm": "GPT Base",
+        "multiplier": 1.959964,
+        "margin": 2,
+        "low": -9.711920800000001,
+        "high": -1.0880792000000001,
+        "state": "uncertain"
+      },
+      {
+        "arm": "GPT Base",
+        "multiplier": 1.959964,
+        "margin": 3,
+        "low": -9.711920800000001,
+        "high": -1.0880792000000001,
+        "state": "uncertain"
+      },
+      {
+        "arm": "GPT Base",
+        "multiplier": 1.959964,
+        "margin": 5,
+        "low": -9.711920800000001,
+        "high": -1.0880792000000001,
+        "state": "uncertain"
+      },
+      {
+        "arm": "GPT Base",
+        "multiplier": 2.1,
+        "margin": 1,
+        "low": -10.020000000000001,
+        "high": -0.7799999999999994,
+        "state": "uncertain"
+      },
+      {
+        "arm": "GPT Base",
+        "multiplier": 2.1,
+        "margin": 2,
+        "low": -10.020000000000001,
+        "high": -0.7799999999999994,
+        "state": "uncertain"
+      },
+      {
+        "arm": "GPT Base",
+        "multiplier": 2.1,
+        "margin": 3,
+        "low": -10.020000000000001,
+        "high": -0.7799999999999994,
+        "state": "uncertain"
+      },
+      {
+        "arm": "GPT Base",
+        "multiplier": 2.1,
+        "margin": 5,
+        "low": -10.020000000000001,
+        "high": -0.7799999999999994,
+        "state": "uncertain"
+      },
+      {
+        "arm": "GPT Tutor",
+        "multiplier": 1.644854,
+        "margin": 1,
+        "low": -2.5383102,
+        "high": 1.7383102000000004,
+        "state": "uncertain"
+      },
+      {
+        "arm": "GPT Tutor",
+        "multiplier": 1.644854,
+        "margin": 2,
+        "low": -2.5383102,
+        "high": 1.7383102000000004,
+        "state": "uncertain"
+      },
+      {
+        "arm": "GPT Tutor",
+        "multiplier": 1.644854,
+        "margin": 3,
+        "low": -2.5383102,
+        "high": 1.7383102000000004,
+        "state": "equivalent"
+      },
+      {
+        "arm": "GPT Tutor",
+        "multiplier": 1.644854,
+        "margin": 5,
+        "low": -2.5383102,
+        "high": 1.7383102000000004,
+        "state": "equivalent"
+      },
+      {
+        "arm": "GPT Tutor",
+        "multiplier": 1.959964,
+        "margin": 1,
+        "low": -2.9479532,
+        "high": 2.1479532000000003,
+        "state": "uncertain"
+      },
+      {
+        "arm": "GPT Tutor",
+        "multiplier": 1.959964,
+        "margin": 2,
+        "low": -2.9479532,
+        "high": 2.1479532000000003,
+        "state": "uncertain"
+      },
+      {
+        "arm": "GPT Tutor",
+        "multiplier": 1.959964,
+        "margin": 3,
+        "low": -2.9479532,
+        "high": 2.1479532000000003,
+        "state": "equivalent"
+      },
+      {
+        "arm": "GPT Tutor",
+        "multiplier": 1.959964,
+        "margin": 5,
+        "low": -2.9479532,
+        "high": 2.1479532000000003,
+        "state": "equivalent"
+      },
+      {
+        "arm": "GPT Tutor",
+        "multiplier": 2.1,
+        "margin": 1,
+        "low": -3.1300000000000003,
+        "high": 2.3300000000000005,
+        "state": "uncertain"
+      },
+      {
+        "arm": "GPT Tutor",
+        "multiplier": 2.1,
+        "margin": 2,
+        "low": -3.1300000000000003,
+        "high": 2.3300000000000005,
+        "state": "uncertain"
+      },
+      {
+        "arm": "GPT Tutor",
+        "multiplier": 2.1,
+        "margin": 3,
+        "low": -3.1300000000000003,
+        "high": 2.3300000000000005,
+        "state": "uncertain"
+      },
+      {
+        "arm": "GPT Tutor",
+        "multiplier": 2.1,
+        "margin": 5,
+        "low": -3.1300000000000003,
+        "high": 2.3300000000000005,
+        "state": "equivalent"
+      }
+    ]
+  },
+  "covariance": {
+    "r_star": 0.0038559111875044747,
+    "share_of_r_range_excluding_zero": 0.49875311720698257,
+    "se_shrink_factor_for_all_r": 1.3719748,
+    "sample_multiplier_for_all_r": 1.88231485183504
+  },
+  "weighted": {
+    "lambda_worst_case": 0.15613316502492997,
+    "lambda_independence": 0.00037782909190552365
+  },
+  "advice": {
+    "switches": [
+      [
+        "Control",
+        "Source",
+        0.09999999999999912
+      ],
+      [
+        "Source",
+        "Both",
+        0.16666666666666677
+      ]
+    ],
+    "effective_prevalence_p05_k5": 0.20833333333333334,
+    "unresolved_ranges": {
+      "Source ICC=0.0": [
+        0.0,
+        0.276
+      ],
+      "Source ICC=0.3": [
+        0.0,
+        0.46
+      ],
+      "Both ICC=0.0": [
+        0.068,
+        0.209
+      ],
+      "Both ICC=0.3": [
+        0.0,
+        0.275
+      ]
+    }
+  },
+  "participant_level": null,
+  "checks": [
+    {
+      "check": "classify: equivalence inside margin",
+      "passed": true
+    },
+    {
+      "check": "classify: interval crossing margin is uncertain",
+      "passed": true
+    },
+    {
+      "check": "classify: deficit below -margin",
+      "passed": true
+    },
+    {
+      "check": "audit counts match the article (5, 1, 5, 0; overlap 2)",
+      "passed": true
+    },
+    {
+      "check": "identity G_2 - G_1 = H_u - H_a",
+      "passed": true
+    },
+    {
+      "check": "both advantages contract under every correlation",
+      "passed": true
+    },
+    {
+      "check": "worst-case threshold agrees with the grid",
+      "passed": true
+    },
+    {
+      "check": "preferred cue at p = 0, 0.12, 0.5 is Control, Source, Both",
+      "passed": true
+    },
+    {
+      "check": "Warning is dominated by Both on both conditional rates",
+      "passed": true
+    }
+  ]
+}
